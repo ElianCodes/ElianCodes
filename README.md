@@ -37,6 +37,7 @@ Side projects:
 - [Search Astro Docs](https://www.raycast.com/ElianCodes/search-astro-docs): a Raycast extension for the Astro docs
 - [Coral](https://getcoral.dev): an open-source ecosystem of independent modules that extend Jellyfin
 - [meetingexcuse.com](https://meetingexcuse.com): get out of meetings, fast
+- [Race Buddy](https://racebuddy.dev/) A telemetry sim-racing app
 
 ## 💡 You might know me from
 
