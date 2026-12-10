@@ -48,11 +48,11 @@ Side projects:
 ## 📝 Latest articles
 
 <!-- BLOG-POST-LIST:START -->
+- [Belgium Is About to Lose 1.1.1.1](https://www.elian.codes/blog/26-12-10-cloudflare-1111-leaves-belgium)
 - [Can Void Replace Satori for Open Graph Images?](https://www.elian.codes/blog/26-12-04-generating-og-images-with-void)
 - [Why Is Everything Moving to Rust?](https://www.elian.codes/blog/26-12-03-why-is-everything-moving-to-rust)
 - [Formatting .astro files with Oxfmt in Vite+](https://www.elian.codes/blog/26-12-02-formatting-astro-files-with-oxfmt)
 - [I Rebuilt My Website &lpar;Again&rpar;. This Time With Astro 7, Vite+ and Void.](https://www.elian.codes/blog/26-11-25-rewriting-my-website-astro-vite-plus-void)
-- [Aurora 1.16.0 brings IPTV, TV remotes and a cinema on Quest](https://www.elian.codes/blog/26-11-23-aurora-1-16-0)
 <!-- BLOG-POST-LIST:END -->
 
 All articles are on [elian.codes/blog](https://www.elian.codes/blog) ([RSS](https://www.elian.codes/blog.xml)).
